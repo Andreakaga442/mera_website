@@ -17,7 +17,7 @@ Puis ouvrez : http://localhost:8000/
 ### Option 1 : GitHub Pages (recommandé, gratuit)
 
 ```
-gh auth login                          # authentifiez-vous sur GitHub (ough un token)
+gh auth login                          # authentifiez-vous sur GitHub (token ou via navigateur)
 gh repo create Mera_Website --public --source=.
 git push origin main:gh-pages           # GitHub Pages sert le dépôt
 ```
@@ -40,7 +40,7 @@ vercel login                            # authentification
 vercel --prod
 ```
 
-### Option 4 :accessible sans credentials
+### Option 4 : accessible sans credentials
 Le serveur local (http://localhost:8089/) reste disponible — pour le réactiver, de retour sur le dossier :
 
 ```
@@ -60,7 +60,7 @@ Mera_website/
 ├── README.md                   — Ce fichier
 ├── gen_webp.py                 — Génère les variantes WebP dans assets/images/ (voir « — Photos — »)
 ├── css/
-│   ├── style.css               — Styles principaux (mobile first, chartsa 2)
+│   ├── style.css               — Styles principaux (mobile first, charter 2)
 │   ├── animations.css          — Animations sobres (révélation au scroll, compteurs, hover)
 │   └── responsive.css          — Adaptation mobile / tablette / desktop (360–1440 px)
 ├── js/
@@ -86,7 +86,7 @@ Pour ajouter une photo :
 2. Référencez-la dans `js/config.js` via `P()` — exemple : `hero: { teamPhoto: P("NomDeMaPhoto.webp") }` (extension déduite automatiquement).
 3. Exécutez `python gen_webp.py` pour générer la variante WebP dans `assets/images/`.
 
-Sans regeneration, le site utilise automatiquement les WebP existants (`img()` dans `main.js`).
+Sans régénération, le site utilise automatiquement les WebP existants (`img()` dans `main.js`).
 
 ## Consulter/modifier les données — `js/config.js`
 
