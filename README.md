@@ -28,7 +28,7 @@ Lien : https://<votre-login>/Mera_Website.github.io
 
 ```
 npm install -g netlify-cli
-netlify login                           # ou GH_TOKEN? non — Netlify : netlify login (navigateur)
+netlify login                           # authentification via navigateur (ou NETLIFY_AUTH_TOKEN)
 netlify deploy --dir=. --prod           # publie la production
 ```
 
