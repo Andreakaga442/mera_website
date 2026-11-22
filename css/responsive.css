@@ -1,0 +1,42 @@
+/*
+ * css/responsive.css — Responsive : mobile first — definitions for mobile (base),
+ * tablet (≥ 640 px), desktop (≥ 1024 px), large (≥ 1440 px).
+ * Contraintes : pas de débordement horizontal, cartes adaptatives, texte lisible.
+ */
+
+/* —— Tablet —— */
+@media (min-width: 640px) {
+  .navbar-links { display: flex; }
+  .navbar-cta.btn { display: inline-flex; }
+  .hamburger { display: none; }
+  .hero-inner { flex-direction: row; align-items: center; gap: 3rem; }
+  .hero-text { flex: 1; min-width: 0; }
+  .hero-photo-wrap { flex: 0 0 300px; width: 300px; height: 300px; margin: 0; }
+  .carousel-nav { display: flex; }
+  .about-inner { flex-direction: row; align-items: flex-start; gap: 3rem; }
+  .about-figures { grid-template-columns: 1fr 1fr; }
+  .hero { padding-top: 4.8rem; }
+}
+
+/* —— Desktop —— */
+@media (min-width: 1024px) {
+  .section { padding-top: 4.2rem; }
+  .mva-grid { grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+  .domaines-grid { grid-template-columns: repeat(4, 1fr); gap: 1.4rem; }
+  .featured-cards { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .team-grid { grid-template-columns: repeat(3, 1fr); gap: 1.4rem; }
+  .ach-photos { flex-direction: row; }
+  .hero-h1 { font-size: clamp(3.2rem, 7vw, 6rem); }
+}
+
+/* —— Grand écran —— */
+@media (min-width: 1440px) {
+  .container { max-width: 1300px; }
+  .footer-icons { margin-top: 2rem; }
+}
+
+/* —— mobile : images featured en colonne complète —— */
+@media (max-width: 639px) {
+  .featured-photos { height: auto; }
+  .featured-photos img { width: 100%; height: 220px; margin-bottom: 0.6rem; }
+}

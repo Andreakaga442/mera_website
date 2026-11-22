@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Laboratoire d'Innovation MERA — Laboratoire de recherche et d'innovation technologique développé par une équipe d'étudiantes de l'École Nationale Supérieure Polytechnique de Douala (ENSP), au Cameroun. Projet MERA — Medical Evaluation and Robotic Assistance — lauré du GCD4F 2026." />
+  <meta name="author" content="Laboratoire d'Innovation MERA" />
+  <meta name="theme-color" content="#0CFFFF" />
+  <meta name="keywords" content="laboratoire, innovation, MERA, robotique, intelligence artificielle, ENSP Douala, GCD4F, Pékin" />
+  <title>Laboratoire d'Innovation MERA</title>
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Laboratoire d'Innovation MERA" />
+  <meta property="og:title" content="Laboratoire d'Innovation MERA" />
+  <meta property="og:description" content="Laboratoire d'Innovation MERA — écosystème d'innovation technologique et scientistique développé par une équipe d'étudiantes de l'École Nationale Supérieure Polytechnique de Douala (ENSP), au Cameroun." />
+
+  <script src="js/config.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#navbar">Aller au contenu principal</a>
+
+  <!-- ==================== Navbar ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a class="navbar-logo" href="index.html" aria-label="Laboratoire d'Innovation MERA — retour à l'accueil">
+        <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16L7 7L9.4 7L12.5 11.4L15.6 7L18 7L18 16L15.6 16L12.5 9.9L9.4 16L7 16Z" fill="currentColor"/></svg>
+        <span class="logo-text">MERA</span>
+      </a>
+      <nav class="navbar-links">
+        <ul>
+          <li><a class="nav-link active" href="#hero">Accueil</a></li>
+          <li><a class="nav-link" href="#apropos">À propos</a></li>
+          <li><a class="nav-link" href="#domaines">Domaines</a></li>
+          <li><a class="nav-link" href="#projets">Projet</a></li>
+          <li><a class="nav-link" href="#realisations">Réalisations</a></li>
+          <li><a class="nav-link" href="#equipe">Équipe</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="navbar-cta btn btn-primary" href="projects.html">Découvrir MERA</a>
+      <button class="hamburger" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a class="nav-link active" href="#hero">Accueil</a></li>
+        <li><a class="nav-link" href="#apropos">À propos</a></li>
+        <li><a class="nav-link" href="#domaines">Domaines</a></li>
+        <li><a class="nav-link" href="#projets">Projet</a></li>
+        <li><a class="nav-link" href="#realisations">Réalisations</a></li>
+        <li><a class="nav-link" href="#equipe">Équipe</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+        <li><a class="navbar-cta btn btn-primary" href="projects.html">Découvrir MERA</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ==================== A — Hero ==================== -->
+  <section class="section hero" id="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="hero-badge">Laboratoire d'Innovation</span>
+        <h1 class="hero-h1">What robots can do. <span class="hero-accent">robots</span></h1>
+        <p class="hero-sub">Discover practical robotics solutions designed to tackle today's and tomorrow's toughest automation challenges.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="projects.html">Découvrir nos projets</a>
+          <a class="btn btn-outline" href="#labour">Explorer notre laboratoire</a>
+        </div>
+        <div class="hero-domains"></div>
+      </div>
+      <div class="hero-photo-wrap">
+        <img class="hero-photo" id="hero-photo" alt="Équipe du laboratoire — photographie">
+        <div class="hero-halo" aria-hidden="true"></div>
+        <div class="hero-floating-card">Gold Award · GCD4F 2026</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== B — À propos ==================== -->
+  <section class="section" id="apropos">
+    <div class="container">
+      <span class="eyebrow">À propos</span>
+      <div class="about-inner">
+        <div class="about-text">
+          <h2 class="h2">Laboratoire d'Innovation MERA</h2>
+          <p class="lead" id="about-desc"></p>
+          <a class="btn btn-outline" href="projects.html">Découvrir MERA</a>
+        </div>
+        <div class="about-figures" id="about-figures"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== C — Notre laboratoire (galerie) ==================== -->
+  <section class="section labour" id="labour">
+    <div class="container">
+      <div class="section-intro">
+        <span class="eyebrow">Notre laboratoire</span>
+        <h2 class="h2">Notre laboratoire</h2>
+        <p class="lead" id="labour-desc"></p>
+      </div>
+      <div class="carousel labour-carousel" id="labour-carousel" data-dots>
+        <button class="carousel-nav carousel-prev" data-carousel="prev" aria-label="Précédent"><svg class="carousel-arrow"><use href="assets/icons/sprite.svg#icon-chevron-left"></use></svg></button>
+        <button class="carousel-nav carousel-next" data-carousel="next" aria-label="Suivant"><svg class="carousel-arrow"><use href="assets/icons/sprite.svg#icon-chevron-right"></use></svg></button>
+        <div class="carousel-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== D — Mission / Vision / Approche ==================== -->
+  <section class="section" id="mission-vision-approche">
+    <div class="container">
+      <div class="section-intro">
+        <span class="eyebrow">Mission, Vision & Approche</span>
+        <h2 class="h2">Notre environnement de travail</h2>
+        <div class="mva-grid" id="mva-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== E — Nos domaines d'intervention ==================== -->
+  <section class="section" id="domaines">
+    <div class="container">
+      <div class="section-intro">
+        <span class="eyebrow">Nos domaines d'intervention</span>
+        <h2 class="h2">Nos domaines d'intervention</h2>
+        <p class="lead">Nous intervenons sur des solutions à l'interface de la technologie et de l'humain, comme également sur des innovations au service de l'environnement — résolument durable.</p>
+        <div class="domaines-grid" id="domaines-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== F — Projet à l'honore (Featured Projects) ==================== -->
+  <section class="section featured-section" id="projets">
+    <div class="container">
+      <span class="eyebrow">Projet à l'honore</span>
+      <div class="featured" id="featured"></div>
+    </div>
+  </section>
+
+  <!-- ==================== G — Réalisations & distinctions ==================== -->
+  <section class="section" id="realisations">
+    <div class="container">
+      <span class="eyebrow">Réalisations & distinctions</span>
+      <div id="achievements"></div>
+    </div>
+  </section>
+
+  <!-- ==================== H — Équipe ==================== -->
+  <section class="section" id="equipe">
+    <div class="container">
+      <div class="section-intro">
+        <span class="eyebrow">Équipe</span>
+        <h2 class="h2">Les membres de l'équipe</h2>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== I — Contact ==================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <span class="eyebrow">Contact</span>
+      <h2 class="h2">Un projet, un partenariat, une collaboration ?</h2>
+      <p class="lead">Recevez notre cas d'usage et nos propositions d'innovation personnalisées — nous reviendrons vers vous rapidement.</p>
+      <div class="contact-cta" id="contact-cta"></div>
+      <div class="social-row" id="contact-social"></div>
+    </div>
+  </section>
+
+  <!-- ==================== Footer ==================== -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-copyright">© 2026 Laboratoire d'Innovation MERA — Tous droits réservés.</p>
+        <p class="footer-right">Fait avec ♥ par l'équipe MERA</p>
+      </div>
+      <div class="footer-icons" id="footer-icons"></div>
+    </div>
+  </footer>
+</body>
+</html>

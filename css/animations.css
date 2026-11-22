@@ -1,0 +1,18 @@
+/*
+ * css/animations.css — Animations sobres — révélation au scroll, compteurs, hover subtils.
+ * Respecte prefers-reduced-motion.
+ */
+
+@keyframes mera-reveal {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+.reveal { opacity: 0; }
+.reveal.visible { animation: mera-reveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1 !important; animation: none !important; }
+  .btn, .mva-card, .domain, .featured-card, .team-card { transition: none !important; }
+  .mva-card:hover, .domain:hover, .featured-card:hover, .team-card:hover { transform: none; }
+}

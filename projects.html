@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MERA — Medical Evaluation and Robotic Assistance — Fiche projet du Laboratoire d'Innovation MERA : robot médical intelligent, application compagnon (médecin / parent-tuteur), IA de prédiction et d'aide à la décision." />
+  <meta name="author" content="Laboratoire d'Innovation MERA" />
+  <meta name="theme-color" content="#0CFFFF" />
+  <title>MERA — Medical Evaluation and Robotic Assistance — Laboratoire d'Innovation MERA</title>
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="MERA — Medical Evaluation and Robotic Assistance — Laboratoire d'Innovation MERA" />
+  <meta property="og:description" content="Fiche projet MERA — robot médical intelligent, application compagnon, IA de prédiction — Laboratoire d'Innovation MERA" />
+
+  <script src="js/config.js" defer></script>
+  <script src="js/carousel.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/interactions.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#navbar">Aller au contenu principal</a>
+
+  <header class="navbar" id="navbar">
+    <div class="navbar-inner">
+      <a class="navbar-logo" href="index.html" aria-label="Laboratoire d'Innovation MERA — retour à l'accueil">
+        <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 16L7 7L9.4 7L12.5 11.4L15.6 7L18 7L18 16L15.6 16L12.5 9.9L9.4 16L7 16Z" fill="currentColor"/></svg>
+        <span class="logo-text">MERA</span>
+      </a>
+      <nav class="navbar-links">
+        <ul>
+          <li><a class="nav-link" href="index.html#hero">Accueil</a></li>
+          <li><a class="nav-link" href="index.html#apropos">À propos</a></li>
+          <li><a class="nav-link" href="index.html#domaines">Domaines</a></li>
+          <li><a class="nav-link" href="index.html#projets">Projet</a></li>
+          <li><a class="nav-link" href="index.html#realisations">Réalisations</a></li>
+          <li><a class="nav-link" href="index.html#equipe">Équipe</a></li>
+          <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="navbar-cta btn btn-primary" href="index.html">Retour à l'accueil</a>
+      <button class="hamburger" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav">
+      <ul>
+        <li><a class="nav-link" href="index.html#hero">Accueil</a></li>
+        <li><a class="nav-link" href="index.html#apropos">À propos</a></li>
+        <li><a class="nav-link" href="index.html#domaines">Domaines</a></li>
+        <li><a class="nav-link" href="index.html#projets">Projet</a></li>
+        <li><a class="nav-link" href="index.html#realisations">Réalisations</a></li>
+        <li><a class="nav-link" href="index.html#equipe">Équipe</a></li>
+        <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+        <li><a class="navbar-cta btn btn-primary" href="index.html">Retour à l'accueil</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- MERA — Fiche projet détaillée -->
+    <section class="section hero" id="mera-detail">
+      <div class="container">
+        <span class="eyebrow">Projet à l'honore</span>
+        <h2>MERA — Medical Evaluation and Robotic Assistance</h2>
+        <p class="lead">MERA est un robot médical intelligent de surveillance préventive de la santé : collecte des paramètres physiologiques et identification précoire de risques grâce à l'IA. Il combine robotique, systèmes embarqués, capteurs médicaux et interaction homme-machine.</p>
+        <div class="carousel mera-carousel" id="mera-carousel">
+          <button class="carousel-nav carousel-prev" data-carousel="prev" aria-label="Précédent"><svg class="carousel-arrow"><use href="assets/icons/sprite.svg#icon-chevron-left"></use></svg></button>
+          <button class="carousel-nav carousel-next" data-carousel="next" aria-label="Suivant"><svg class="carousel-arrow"><use href="assets/icons/sprite.svg#icon-chevron-right"></use></svg></button>
+          <div class="carousel-track"></div>
+        </div>
+        <h3 class="mera-sub-title">Fonctionnement et technologies</h3>
+        <ol class="specs-list" id="mera-specs"></ol>
+        <a class="btn btn-primary" href="index.html">Revenir à l'accueil</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <p class="footer-copyright">© 2026 Laboratoire d'Innovation MERA — Tous droits réservés.</p>
+        <p class="footer-right">Fait avec ♥ par l'équipe MERA</p>
+      </div>
+      <div class="footer-icons" id="footer-icons"></div>
+    </div>
+  </footer>
+</body>
+</html>
